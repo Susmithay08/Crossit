@@ -13,6 +13,8 @@ A 3D cross it browser game built with **React + TypeScript + Vite + Three.js**.
 
 ![Cross It Preview](./Live.png)
 
+Play it here : https://crossit-bysush.vercel.app/
+
 ## 🚀 Getting Started
 
 ```bash
