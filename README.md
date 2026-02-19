@@ -1,6 +1,6 @@
-# 🐸 Crossy Road
+#  CrossyIT
 
-A 3D crossy road browser game built with **React + TypeScript + Vite + Three.js**.
+A 3D crossy it browser game built with **React + TypeScript + Vite + Three.js**.
 
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript)
